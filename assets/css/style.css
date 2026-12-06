@@ -207,3 +207,4 @@ a { color: var(--accent); }
   .proj { grid-template-columns: 1fr; }
 }
 @media (max-width: 480px) { .grid { --cols: 1 !important; } }
+@media (max-width: 420px) { .brand { display: none; } } /* "About" already links home; frees room for all menu items */
