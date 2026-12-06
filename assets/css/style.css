@@ -208,3 +208,5 @@ a { color: var(--accent); }
 }
 @media (max-width: 480px) { .grid { --cols: 1 !important; } }
 @media (max-width: 420px) { .brand { display: none; } } /* "About" already links home; frees room for all menu items */
+.proj-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.proj-year { font-size: 12.5px; font-weight: 600; color: var(--muted); background: var(--surface-2); padding: 2px 9px; border-radius: 6px; font-variant-numeric: tabular-nums; white-space: nowrap; }

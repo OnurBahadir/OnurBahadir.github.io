@@ -10,6 +10,6 @@ permalink: /projects/
 
 <div class="proj proj-page">
   {% for p in site.data.projects %}
-  <a href="{{ p.url }}"><b>{{ p.name }}</b><p>{{ p.description }}</p><small>{{ p.languages }}</small></a>
+  <a href="{{ p.url }}"><b>{{ p.name }}</b><p>{{ p.description }}</p><span class="proj-foot"><small>{{ p.languages }}</small>{% if p.year %}<span class="proj-year">{{ p.year }}</span>{% endif %}</span></a>
   {% endfor %}
 </div>

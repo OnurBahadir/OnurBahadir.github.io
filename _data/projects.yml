@@ -1,33 +1,40 @@
 # Projects shown on the Projects page. "featured: true" also shows it on the home page.
+# year: a single year ("2022") or a range ("2020–2022").
 - name: SLM wavefront shaping
   description: Experimental focusing of broadband light with a spatial light modulator and CCD feedback.
   languages: Python
+  year: "2022"
   url: https://github.com/OnurBahadir/slm_simulation
   featured: true
 
 - name: physics-projects
   description: Computational physics course codes, Planck radiation, Snell's law and the Phys400 SPR project.
   languages: Python · Rust
+  year: "2020–2023"
   url: https://github.com/OnurBahadir/physics-projects
   featured: true
 
 - name: numeth
   description: A small C++ library of numerical methods for root finding and integration.
   languages: C++
+  year: "2021"
   url: https://github.com/OnurBahadir/numeth
   featured: true
 
 - name: Project Euler
   description: Solutions to Project Euler problems.
   languages: C++ · Rust
+  year: "2020–2022"
   url: https://github.com/OnurBahadir/Project_Euler
 
 - name: C++20 Ranges benchmark
   description: Comparing C++20 ranges with standard algorithms for generate and sort.
   languages: C++
+  year: "2022"
   url: https://github.com/OnurBahadir/Benchmark-Cpp20-Ranges
 
 - name: NATO phonetic alphabet translator
   description: Converts text to and from the NATO phonetic alphabet.
   languages: C++
+  year: "2020–2021"
   url: https://github.com/OnurBahadir/NPA_Translator
