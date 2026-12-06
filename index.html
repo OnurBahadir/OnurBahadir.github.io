@@ -13,7 +13,7 @@ title: Home
     {% if site.links.orcid != "" %}<a class="btn" href="{{ site.links.orcid }}">ORCID</a>{% endif %}
     {% if site.links.scholar != "" %}<a class="btn" href="{{ site.links.scholar }}">Google Scholar</a>{% endif %}
     {% if site.links.github != "" %}<a class="btn" href="{{ site.links.github }}">GitHub</a>{% endif %}
-    {% if site.links.email != "" %}<a class="btn" href="mailto:{{ site.links.email }}">Email</a>{% endif %}
+    {% if site.links.email != "" %}{% assign em = site.links.email | split: "@" %}<a class="btn mail-btn" href="#" data-u="{{ em[0] }}" data-d="{{ em[1] }}" aria-label="Email"><span aria-hidden="true">✉️</span></a>{% endif %}
   </div>
 </section>
 

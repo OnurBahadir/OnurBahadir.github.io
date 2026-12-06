@@ -196,6 +196,14 @@
     if (h && byId[h]) openPoster(h, false);
   }
 
+  /* ---------- email button: address assembled here, not in the HTML ---------- */
+  document.querySelectorAll(".mail-btn[data-u]").forEach(function (a) {
+    var addr = a.getAttribute("data-u") + "@" + a.getAttribute("data-d");
+    a.href = "mailto:" + addr;
+    a.setAttribute("data-tip", addr);
+    a.setAttribute("aria-label", "Email: " + addr);
+  });
+
   /* ---------- theme toggle ---------- */
   var tt = document.getElementById("theme-toggle");
   if (tt) {
