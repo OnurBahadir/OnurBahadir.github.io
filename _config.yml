@@ -13,14 +13,13 @@ author:
 # Home page
 affiliation: Department of Photonics, Faculty of Applied Sciences, Gazi University
 affiliation_short: Department of Photonics · Gazi University
-hero_title: "Hi, I'm Onur."
-hero_subtitle: "I study 2D materials."
+hero_title: "Onur Bahadır"
+hero_subtitle: "PhD Student & Research Assistant in Photonics"
 bio: >-
-  I'm a PhD student and research assistant in Photonics at Gazi University,
-  studying two-dimensional materials for optoelectronic applications by
-  combining density functional theory (DFT) for electronic and optical
-  properties with machine-learning interatomic potentials for structural and
-  dynamical properties.
+  My research focuses on two-dimensional materials for optoelectronic
+  applications. I combine density functional theory (DFT), for electronic and
+  optical properties, with machine-learning interatomic potentials, for
+  structural and dynamical properties.
 
 # Links: leave a value empty ("") to hide its button.
 links:

@@ -4,7 +4,8 @@ title: Home
 ---
 <section class="hero">
   <span class="eyebrow">● {{ site.affiliation_short }}</span>
-  <h1>{{ site.hero_title }}<br><span>{{ site.hero_subtitle }}</span></h1>
+  <h1>{{ site.hero_title }}</h1>
+  <p class="tagline">{{ site.hero_subtitle }}</p>
   <p class="lead">{{ site.bio }}</p>
   <div class="socials">
     {% if site.links.cv != "" %}<a class="btn primary" href="{{ site.links.cv | relative_url }}">CV (PDF)</a>{% endif %}
