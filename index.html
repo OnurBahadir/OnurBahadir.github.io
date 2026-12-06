@@ -6,14 +6,18 @@ title: Home
   <span class="eyebrow">● {{ site.affiliation_short }}</span>
   <h1>{{ site.hero_title }}</h1>
   <p class="tagline">{{ site.hero_subtitle }}</p>
+  <ul class="contact" aria-label="Contact">
+    {% if site.links.email != "" %}<li><a href="mailto:{{ site.links.email }}"><span class="ico" aria-hidden="true">✉️</span>{{ site.links.email }}</a></li>{% endif %}
+    {% if site.links.linkedin != "" %}<li><a href="{{ site.links.linkedin }}" target="_blank" rel="noopener"><span class="ico" aria-hidden="true">💼</span>LinkedIn</a></li>{% endif %}
+    {% if site.links.avesis != "" %}<li><a href="{{ site.links.avesis }}" target="_blank" rel="noopener"><span class="ico" aria-hidden="true">🎓</span>Gazi AVESİS</a></li>{% endif %}
+    {% if site.links.github != "" %}<li><a href="{{ site.links.github }}" target="_blank" rel="noopener"><span class="ico" aria-hidden="true">💻</span>GitHub</a></li>{% endif %}
+    {% if site.links.orcid != "" %}<li><a href="{{ site.links.orcid }}" target="_blank" rel="noopener"><span class="ico" aria-hidden="true">🆔</span>ORCID</a></li>{% endif %}
+    {% if site.links.scholar != "" %}<li><a href="{{ site.links.scholar }}" target="_blank" rel="noopener"><span class="ico" aria-hidden="true">📚</span>Google Scholar</a></li>{% endif %}  </ul>
   <p class="lead">{{ site.bio }}</p>
   <div class="socials">
     {% if site.links.cv != "" %}<a class="btn primary" href="{{ site.links.cv | relative_url }}">CV (PDF)</a>{% endif %}
     <a class="btn{% if site.links.cv == "" %} primary{% endif %}" href="{{ '/posters/' | relative_url }}">Posters &amp; Talks</a>
-    {% if site.links.orcid != "" %}<a class="btn" href="{{ site.links.orcid }}">ORCID</a>{% endif %}
-    {% if site.links.scholar != "" %}<a class="btn" href="{{ site.links.scholar }}">Google Scholar</a>{% endif %}
-    {% if site.links.github != "" %}<a class="btn" href="{{ site.links.github }}">GitHub</a>{% endif %}
-    {% if site.links.email != "" %}<a class="btn" href="mailto:{{ site.links.email }}">Email</a>{% endif %}
+    <a class="btn" href="{{ '/projects/' | relative_url }}">Projects</a>
   </div>
 </section>
 
