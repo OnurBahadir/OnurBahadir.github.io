@@ -3,13 +3,11 @@ layout: default
 title: Home
 ---
 <section class="hero">
-  <span class="eyebrow">● {{ site.affiliation_short }}</span>
   <h1>{{ site.hero_title }}</h1>
   <p class="tagline">{{ site.hero_subtitle }}</p>
   <p class="lead">{{ site.bio }}</p>
   <div class="socials">
     {% if site.links.cv != "" %}<a class="btn primary" href="{{ site.links.cv | relative_url }}">CV (PDF)</a>{% endif %}
-    <a class="btn{% if site.links.cv == "" %} primary{% endif %}" href="{{ '/posters/' | relative_url }}">Posters &amp; Talks</a>
     {% if site.links.orcid != "" %}<a class="btn" href="{{ site.links.orcid }}">ORCID</a>{% endif %}
     {% if site.links.scholar != "" %}<a class="btn" href="{{ site.links.scholar }}">Google Scholar</a>{% endif %}
     {% if site.links.github != "" %}<a class="btn" href="{{ site.links.github }}">GitHub</a>{% endif %}
