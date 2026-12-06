@@ -3,7 +3,7 @@
     <a class="brand" href="{{ '/' | relative_url }}"><i>OB</i><span>{{ site.title }}</span></a>
     <div class="nav-links">
       <a class="l{% if page.url == '/' %} on{% endif %}" href="{{ '/' | relative_url }}">About</a>
-      <a class="l{% if page.url contains '/posters/' %} on{% endif %}" href="{{ '/posters/' | relative_url }}">Posters &amp; Talks</a>
+      <a class="l{% if page.url contains '/posters/' %} on{% endif %}" href="{{ '/posters/' | relative_url }}">Posters<span class="hide-sm"> &amp; Talks</span></a>
       {% if site.data.publications and site.data.publications.size > 0 %}
       <a class="l{% if page.url contains '/publications/' %} on{% endif %}" href="{{ '/publications/' | relative_url }}">Publications</a>
       {% endif %}

@@ -59,7 +59,8 @@ a { color: var(--accent); }
 .nav .wrap { display: flex; align-items: center; height: 64px; gap: 6px; }
 .brand { font-weight: 700; font-size: 17px; letter-spacing: -.01em; margin-right: auto; text-decoration: none; color: var(--ink); display: flex; align-items: center; gap: 10px; }
 .brand i { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #3b5bdb, #7c3aed); display: grid; place-items: center; color: #fff; font-style: normal; font-size: 13px; }
-.nav-links { display: flex; gap: 2px; }
+.nav-links { display: flex; gap: 2px; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+.nav-links::-webkit-scrollbar { display: none; }
 .nav a.l { text-decoration: none; color: var(--muted); font-size: 15px; padding: 7px 14px; border-radius: 999px; white-space: nowrap; }
 .nav a.l:hover { color: var(--ink); }
 .nav a.l.on { color: var(--ink); background: var(--surface); box-shadow: var(--shadow); font-weight: 600; }
@@ -176,7 +177,12 @@ a { color: var(--accent); }
   .hero h1 { font-size: 38px; }
   .page-head h1 { font-size: 32px; }
   .brand span { display: none; }
+  .brand { margin-right: 4px; flex: none; }
+  .nav-links { flex: 1; justify-content: flex-end; }
   .nav a.l { padding: 6px 9px; font-size: 14px; }
+  .theme { flex: none; margin-left: 4px; }
+  .viewer, .viewer-title, .hide-sm { display: none; }
+  .sec-head h2 { font-size: 22px; }
   .toolbar { position: static; }
   .overlay { padding: 0; }
   .modal { border-radius: 0; height: 100%; }
