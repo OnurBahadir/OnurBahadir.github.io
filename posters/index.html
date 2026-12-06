@@ -1,0 +1,32 @@
+---
+layout: default
+title: Posters & Talks
+description: Conference posters, talks and project reports by Onur Bahadır, with abstracts and PDFs.
+---
+<header class="page-head">
+  <h1>Posters &amp; Talks</h1>
+  <p>Conference posters, talks and project reports, with abstracts and PDFs.</p>
+</header>
+
+<div class="toolbar">
+  <label class="search">
+    <span aria-hidden="true">⌕</span>
+    <input id="q" type="search" placeholder="Search title, event or topic…" autocomplete="off">
+  </label>
+  <div class="seg" id="filter" role="group" aria-label="Filter by type">
+    <button class="on" data-f="All">All</button><button data-f="Poster">Posters</button><button data-f="Talk">Talks</button><button data-f="Report">Reports</button>
+  </div>
+  <select class="select" id="sort" aria-label="Sort">
+    <option value="new">Newest first</option>
+    <option value="old">Oldest first</option>
+    <option value="az">Title A–Z</option>
+  </select>
+  <span class="spacer"></span>
+  <span class="count" id="count"></span>
+  <div class="seg cols-toggle" id="cols" role="group" aria-label="Cards per row">
+    <button data-c="3">▦ 3</button><button class="on" data-c="4">▦ 4</button><button data-c="5">▦ 5</button>
+  </div>
+</div>
+
+<section class="grid" id="grid" style="--cols:4"></section>
+<p class="empty" id="empty" hidden>Nothing matches your search.</p>

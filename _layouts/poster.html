@@ -1,0 +1,44 @@
+---
+layout: default
+---
+{%- assign type = page.type | default: "Poster" -%}
+<article class="poster-page" data-type="{{ type }}">
+  <a class="back" href="{{ '/posters/' | relative_url }}">← All posters &amp; talks</a>
+  <div class="detail">
+    <div class="detail-left">
+      {% if page.thumbnail %}
+      <a href="{{ page.pdf | relative_url }}"><img class="detail-img" src="{{ page.thumbnail | relative_url }}" alt="First page of {{ page.title | escape }}"></a>
+      {% endif %}
+    </div>
+    <div class="detail-right">
+      <span class="kicker">{{ type }} · {{ page.date | date: "%Y" }}</span>
+      <h1>{{ page.title }}</h1>
+      {% if page.authors %}<p class="who">{{ page.authors }}</p>{% endif %}
+      <dl class="facts">
+        {% if page.event %}<dt>Event</dt><dd>{{ page.event }}</dd>{% endif %}
+        {% if page.institution %}<dt>Institution</dt><dd>{{ page.institution }}</dd>{% endif %}
+        {% if page.advisor %}<dt>Advisor</dt><dd>{{ page.advisor }}</dd>{% endif %}
+        {% if page.location %}<dt>Location</dt><dd>{{ page.location }}</dd>{% endif %}
+        <dt>Date</dt><dd>{{ page.date | date: "%B %Y" }}</dd>
+        {% if page.topics %}<dt>Topics</dt><dd>{{ page.topics | join: ", " }}</dd>{% endif %}
+      </dl>
+      {% if page.abstract %}
+      <h4>Abstract</h4>
+      <p class="abs">{{ page.abstract }}</p>
+      {% endif %}
+      <div class="actions">
+        {% if page.pdf %}<a class="btn primary" href="{{ page.pdf | relative_url }}" download>⤓ Download PDF</a>
+        <a class="btn" href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">⛶ View full screen</a>{% endif %}
+        {% if page.doi and page.doi != "" %}<a class="btn" href="https://doi.org/{{ page.doi }}">DOI</a>{% endif %}
+        <button class="btn" type="button" data-cite="{{ page.slug }}">Cite (BibTeX)</button>
+        {% if page.code and page.code != "" %}<a class="btn" href="{{ page.code }}">Code</a>{% endif %}
+      </div>
+    </div>
+  </div>
+  {% if page.pdf %}
+  <h2 class="viewer-title">Poster</h2>
+  <object class="viewer" data="{{ page.pdf | relative_url }}" type="application/pdf">
+    <p><a href="{{ page.pdf | relative_url }}">Open the PDF</a></p>
+  </object>
+  {% endif %}
+</article>

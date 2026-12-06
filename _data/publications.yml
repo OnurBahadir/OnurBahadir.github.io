@@ -1,0 +1,9 @@
+# Publications. The "Publications" menu item appears once this list has an entry.
+# Example:
+# - title: Paper title
+#   authors: H. O. Bahadır, A. Coauthor
+#   venue: Journal name, 12(3), 45–67
+#   year: 2026
+#   url: https://doi.org/10.xxxx/xxxxx
+#   pdf: /files/papers/2026-paper.pdf
+[]

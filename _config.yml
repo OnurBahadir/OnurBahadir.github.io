@@ -1,0 +1,59 @@
+# ---------------------------------------------------------------
+# Site settings: edit the values below to change the site text.
+# ---------------------------------------------------------------
+title: Onur Bahadır
+description: Posters, talks and projects in photonics and physics by Onur Bahadır.
+url: https://onurbahadir.github.io
+baseurl: ""
+lang: en
+
+author:
+  name: Onur Bahadır
+
+# Home page
+affiliation: Department of Photonics, Faculty of Applied Sciences, Gazi University
+affiliation_short: Department of Photonics · Gazi University
+hero_title: "Hi, I'm Onur."
+hero_subtitle: "I work on light."
+bio: >-
+  I'm based at the Department of Photonics, Faculty of Applied Sciences,
+  Gazi University. I'm interested in plasmonic sensing, wavefront shaping
+  with spatial light modulators, and the computational tools behind them.
+interests:
+  - Photonics
+  - Plasmonic sensors
+  - Wavefront shaping
+  - Computational physics
+
+# Links: leave a value empty ("") to hide its button.
+links:
+  cv: ""            # e.g. /files/cv.pdf
+  orcid: ""         # e.g. https://orcid.org/0000-0000-0000-0000
+  scholar: ""       # e.g. https://scholar.google.com/citations?user=XXXX
+  github: https://github.com/OnurBahadir
+  email: ""         # e.g. name@gazi.edu.tr
+
+# ---------------------------------------------------------------
+# Build settings (no need to change)
+# ---------------------------------------------------------------
+collections:
+  posters:
+    output: true
+    permalink: /posters/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: posters
+    values:
+      layout: poster
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - scripts/
+  - Gemfile
+  - Gemfile.lock

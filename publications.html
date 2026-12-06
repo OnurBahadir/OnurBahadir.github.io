@@ -1,0 +1,25 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+---
+<header class="page-head">
+  <h1>Publications</h1>
+</header>
+
+<div class="pubs">
+  {% assign pubs = site.data.publications | sort: "year" | reverse %}
+  {% for p in pubs %}
+  <article class="pub">
+    <span class="pub-year">{{ p.year }}</span>
+    <div>
+      <h3>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+      <p>{{ p.authors }}</p>
+      <p class="muted">{{ p.venue }}</p>
+      {% if p.pdf %}<a class="btn small" href="{{ p.pdf | relative_url }}">PDF</a>{% endif %}
+    </div>
+  </article>
+  {% else %}
+  <p class="empty">Publications will be listed here. Until then, see <a href="{{ '/posters/' | relative_url }}">Posters &amp; Talks</a>.</p>
+  {% endfor %}
+</div>

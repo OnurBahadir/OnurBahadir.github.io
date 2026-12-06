@@ -1,0 +1,17 @@
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="{{ '/' | relative_url }}"><i>OB</i><span>{{ site.title }}</span></a>
+    <div class="nav-links">
+      <a class="l{% if page.url == '/' %} on{% endif %}" href="{{ '/' | relative_url }}">About</a>
+      <a class="l{% if page.url contains '/posters/' %} on{% endif %}" href="{{ '/posters/' | relative_url }}">Posters &amp; Talks</a>
+      {% if site.data.publications and site.data.publications.size > 0 %}
+      <a class="l{% if page.url contains '/publications/' %} on{% endif %}" href="{{ '/publications/' | relative_url }}">Publications</a>
+      {% endif %}
+      <a class="l{% if page.url contains '/projects/' %} on{% endif %}" href="{{ '/projects/' | relative_url }}">Projects</a>
+      {% if site.links.cv != "" %}<a class="l" href="{{ site.links.cv | relative_url }}">CV</a>{% endif %}
+    </div>
+    <button class="theme" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+      <span class="moon">☾</span><span class="sun">☀</span>
+    </button>
+  </div>
+</nav>

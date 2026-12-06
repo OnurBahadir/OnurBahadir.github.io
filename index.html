@@ -1,0 +1,38 @@
+---
+layout: default
+title: Home
+---
+<section class="hero">
+  <span class="eyebrow">● {{ site.affiliation_short }}</span>
+  <h1>{{ site.hero_title }}<br><span>{{ site.hero_subtitle }}</span></h1>
+  <p class="lead">{{ site.bio }}</p>
+  <div class="chips">{% for i in site.interests %}<span>{{ i }}</span>{% endfor %}</div>
+  <div class="socials">
+    {% if site.links.cv != "" %}<a class="btn primary" href="{{ site.links.cv | relative_url }}">CV (PDF)</a>{% endif %}
+    <a class="btn{% if site.links.cv == "" %} primary{% endif %}" href="{{ '/posters/' | relative_url }}">Posters &amp; Talks</a>
+    {% if site.links.orcid != "" %}<a class="btn" href="{{ site.links.orcid }}">ORCID</a>{% endif %}
+    {% if site.links.scholar != "" %}<a class="btn" href="{{ site.links.scholar }}">Google Scholar</a>{% endif %}
+    {% if site.links.github != "" %}<a class="btn" href="{{ site.links.github }}">GitHub</a>{% endif %}
+    {% if site.links.email != "" %}<a class="btn" href="mailto:{{ site.links.email }}">Email</a>{% endif %}
+  </div>
+</section>
+
+<section class="sec">
+  <div class="sec-head">
+    <h2>Latest posters &amp; talks</h2>
+    <a href="{{ '/posters/' | relative_url }}">View all →</a>
+  </div>
+  <div class="grid" id="latest" data-limit="4" style="--cols:4"></div>
+</section>
+
+<section class="sec">
+  <div class="sec-head">
+    <h2>Projects</h2>
+    <a href="{{ '/projects/' | relative_url }}">All projects →</a>
+  </div>
+  <div class="proj">
+    {% for p in site.data.projects %}{% if p.featured %}
+    <a href="{{ p.url }}"><b>{{ p.name }}</b><p>{{ p.description }}</p><small>{{ p.languages }}</small></a>
+    {% endif %}{% endfor %}
+  </div>
+</section>

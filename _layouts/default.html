@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  {% seo %}
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  {% include nav.html %}
+  <main class="wrap">
+    {{ content }}
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <span>© {{ site.time | date: "%Y" }} {{ site.author.name }}</span>
+      <span>{% if site.links.github != "" %}<a href="{{ site.links.github }}">GitHub</a> · {% endif %}Built with Jekyll on GitHub Pages</span>
+    </div>
+  </footer>
+  <div class="overlay" id="overlay" hidden></div>
+  {% include posters-data.html %}
+  <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

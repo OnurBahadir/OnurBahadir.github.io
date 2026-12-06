@@ -1,0 +1,15 @@
+---
+layout: default
+title: Projects
+permalink: /projects/
+---
+<header class="page-head">
+  <h1>Projects</h1>
+  <p>Code and research projects. All of them are on <a href="{{ site.links.github }}">GitHub</a>.</p>
+</header>
+
+<div class="proj proj-page">
+  {% for p in site.data.projects %}
+  <a href="{{ p.url }}"><b>{{ p.name }}</b><p>{{ p.description }}</p><small>{{ p.languages }}</small></a>
+  {% endfor %}
+</div>
