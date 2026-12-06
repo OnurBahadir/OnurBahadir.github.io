@@ -194,8 +194,9 @@ a { color: var(--accent); }
   .page-head h1 { font-size: 32px; }
   .brand span { display: none; }
   .brand { margin-right: 4px; flex: none; }
-  .nav-links { flex: 1; justify-content: flex-end; }
-  .nav a.l { padding: 6px 9px; font-size: 14px; }
+  .nav-links { flex: 1; }
+  .nav-links > :first-child { margin-left: auto; } /* right-align without hiding overflow on the left */
+  .nav a.l { padding: 6px 7px; font-size: 13.5px; }
   .theme { flex: none; margin-left: 4px; }
   .viewer, .viewer-title, .hide-sm { display: none; }
   .sec-head h2 { font-size: 22px; }
