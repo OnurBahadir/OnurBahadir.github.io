@@ -7,12 +7,25 @@ title: Home
   <h1>{{ site.hero_title }}</h1>
   <p class="tagline">{{ site.hero_subtitle }}</p>
   <ul class="contact" aria-label="Contact">
-    {% if site.links.email != "" %}<li><a href="mailto:{{ site.links.email }}"><span class="ico" aria-hidden="true">✉️</span>{{ site.links.email }}</a></li>{% endif %}
-    {% if site.links.linkedin != "" %}<li><a href="{{ site.links.linkedin }}" target="_blank" rel="noopener"><span class="ico" aria-hidden="true">💼</span>LinkedIn</a></li>{% endif %}
-    {% if site.links.avesis != "" %}<li><a href="{{ site.links.avesis }}" target="_blank" rel="noopener"><span class="ico" aria-hidden="true">🎓</span>Gazi AVESİS</a></li>{% endif %}
-    {% if site.links.github != "" %}<li><a href="{{ site.links.github }}" target="_blank" rel="noopener"><span class="ico" aria-hidden="true">💻</span>GitHub</a></li>{% endif %}
-    {% if site.links.orcid != "" %}<li><a href="{{ site.links.orcid }}" target="_blank" rel="noopener"><span class="ico" aria-hidden="true">🆔</span>ORCID</a></li>{% endif %}
-    {% if site.links.scholar != "" %}<li><a href="{{ site.links.scholar }}" target="_blank" rel="noopener"><span class="ico" aria-hidden="true">📚</span>Google Scholar</a></li>{% endif %}  </ul>
+    {%- if site.links.email != "" %}{% assign em = site.links.email | split: "@" %}
+    <li><a class="ico-btn" href="#" data-u="{{ em[0] }}" data-d="{{ em[1] }}" data-name="Email" aria-label="Email"><span aria-hidden="true">✉️</span></a></li>
+    {%- endif %}
+    {%- if site.links.linkedin != "" %}
+    <li><a class="ico-btn" href="{{ site.links.linkedin }}" target="_blank" rel="noopener" data-name="LinkedIn" aria-label="LinkedIn"><span aria-hidden="true">💼</span></a></li>
+    {%- endif %}
+    {%- if site.links.avesis != "" %}
+    <li><a class="ico-btn" href="{{ site.links.avesis }}" target="_blank" rel="noopener" data-name="Gazi AVESİS" aria-label="Gazi AVESİS"><span aria-hidden="true">🎓</span></a></li>
+    {%- endif %}
+    {%- if site.links.github != "" %}
+    <li><a class="ico-btn" href="{{ site.links.github }}" target="_blank" rel="noopener" data-name="GitHub" aria-label="GitHub"><span aria-hidden="true">💻</span></a></li>
+    {%- endif %}
+    {%- if site.links.orcid != "" %}
+    <li><a class="ico-btn" href="{{ site.links.orcid }}" target="_blank" rel="noopener" data-name="ORCID" aria-label="ORCID"><span aria-hidden="true">🆔</span></a></li>
+    {%- endif %}
+    {%- if site.links.scholar != "" %}
+    <li><a class="ico-btn" href="{{ site.links.scholar }}" target="_blank" rel="noopener" data-name="Google Scholar" aria-label="Google Scholar"><span aria-hidden="true">📚</span></a></li>
+    {%- endif %}
+  </ul>
   <p class="lead">{{ site.bio }}</p>
   <div class="socials">
     {% if site.links.cv != "" %}<a class="btn primary" href="{{ site.links.cv | relative_url }}">CV (PDF)</a>{% endif %}
