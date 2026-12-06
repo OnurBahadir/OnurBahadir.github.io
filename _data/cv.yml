@@ -1,0 +1,19 @@
+# CV sections shown on the /cv/ page. While this list is empty the page says
+# "coming soon". Put a PDF version at files/cv.pdf and set links.cv in
+# _config.yml to "/files/cv.pdf" to show a download button.
+#
+# Example:
+# - section: Education
+#   items:
+#     - title: PhD in Photonics
+#       org: Gazi University
+#       period: YYYY – present
+#       details: One-line description
+#     - title: BSc in Physics
+#       org: Middle East Technical University
+#       period: YYYY – YYYY
+#
+# - section: Skills
+#   items:
+#     - title: DFT, machine-learning interatomic potentials, Python, C++
+[]

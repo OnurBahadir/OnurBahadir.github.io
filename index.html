@@ -6,7 +6,6 @@ title: Home
   <span class="eyebrow">● {{ site.affiliation_short }}</span>
   <h1>{{ site.hero_title }}<br><span>{{ site.hero_subtitle }}</span></h1>
   <p class="lead">{{ site.bio }}</p>
-  <div class="chips">{% for i in site.interests %}<span>{{ i }}</span>{% endfor %}</div>
   <div class="socials">
     {% if site.links.cv != "" %}<a class="btn primary" href="{{ site.links.cv | relative_url }}">CV (PDF)</a>{% endif %}
     <a class="btn{% if site.links.cv == "" %} primary{% endif %}" href="{{ '/posters/' | relative_url }}">Posters &amp; Talks</a>

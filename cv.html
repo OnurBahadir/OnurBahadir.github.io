@@ -1,0 +1,31 @@
+---
+layout: default
+title: CV
+permalink: /cv/
+---
+<header class="page-head">
+  <h1>Curriculum Vitae</h1>
+  {% if site.links.cv != "" %}
+  <p><a class="btn primary" href="{{ site.links.cv | relative_url }}" download>⤓ Download CV (PDF)</a></p>
+  {% endif %}
+</header>
+
+<div class="cv">
+  {% for s in site.data.cv %}
+  <section class="cv-sec">
+    <h2>{{ s.section }}</h2>
+    {% for i in s.items %}
+    <div class="cv-item">
+      <span class="cv-period">{{ i.period }}</span>
+      <div>
+        <h3>{{ i.title }}</h3>
+        {% if i.org %}<p class="muted">{{ i.org }}</p>{% endif %}
+        {% if i.details %}<p>{{ i.details }}</p>{% endif %}
+      </div>
+    </div>
+    {% endfor %}
+  </section>
+  {% else %}
+  <p class="empty">My CV will be available here soon.</p>
+  {% endfor %}
+</div>

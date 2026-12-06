@@ -42,5 +42,6 @@ GitHub Pages bu repoyu Jekyll ile otomatik derler; `main` dalına her push'tan
 | İsim, kurum, kısa biyografi, ilgi alanları | `_config.yml` |
 | ORCID, Google Scholar, e-posta, CV bağlantıları (boş bırakılan gizlenir) | `_config.yml` → `links` |
 | Projeler | `_data/projects.yml` (`featured: true` ana sayfada da gösterir) |
+| CV sayfası (boşken "yakında" yazar) | `_data/cv.yml`; PDF için `files/cv.pdf` + `_config.yml` → `links.cv` |
 | Yayınlar (ilk kayıt eklenince menüde "Publications" çıkar) | `_data/publications.yml` |
 | Renkler ve görünüm | `assets/css/style.css` |

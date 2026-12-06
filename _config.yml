@@ -16,14 +16,11 @@ affiliation_short: Department of Photonics · Gazi University
 hero_title: "Hi, I'm Onur."
 hero_subtitle: "I work on light."
 bio: >-
-  I'm based at the Department of Photonics, Faculty of Applied Sciences,
-  Gazi University. I'm interested in plasmonic sensing, wavefront shaping
-  with spatial light modulators, and the computational tools behind them.
-interests:
-  - Photonics
-  - Plasmonic sensors
-  - Wavefront shaping
-  - Computational physics
+  I'm a PhD student and research assistant in Photonics at Gazi University,
+  studying two-dimensional materials for optoelectronic applications by
+  combining density functional theory (DFT) for electronic and optical
+  properties with machine-learning interatomic potentials for structural and
+  dynamical properties.
 
 # Links: leave a value empty ("") to hide its button.
 links:
