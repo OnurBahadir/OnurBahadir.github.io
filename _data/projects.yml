@@ -1,7 +1,7 @@
 # Projects shown on the Projects page. "featured: true" also shows it on the home page.
 # year: a single year ("2022") or a range ("2020–2022").
 - name: MERGEN3D
-  description: Fast 3D viewer for crystal structures, molecules and volumetric data. Opens CIF, POSCAR, XYZ, PDB and MOL files and draws a million atoms at over 60 FPS.
+  description: "Molecular & Electronic Rendering Graphics Engine: fast 3D visualization of crystal structures, molecules and volumetric data."
   languages: Rust · WGSL
   year: "2026"
   url: https://github.com/OnurBahadir/mergen3d
