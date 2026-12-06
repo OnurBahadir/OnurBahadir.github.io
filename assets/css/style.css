@@ -80,14 +80,6 @@ a { color: var(--accent); }
 .hero h1 { font-size: 56px; line-height: 1.07; letter-spacing: -.03em; margin: 0 0 16px; }
 .hero h1 { margin-bottom: 10px; }
 .tagline { display: inline-block; margin: 0 0 22px; font-size: 26px; font-weight: 600; letter-spacing: -.01em; line-height: 1.3; background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.contact { list-style: none; padding: 0; margin: 0 0 26px; display: flex; flex-wrap: wrap; gap: 10px; }
-.ico-btn { position: relative; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font-size: 20px; line-height: 1; text-decoration: none; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); transition: transform .15s, border-color .15s, background .15s; }
-.ico-btn:hover, .ico-btn:focus-visible { transform: translateY(-2px); border-color: var(--accent); background: var(--accent-soft); outline: none; }
-/* tooltip: "Name · address", shown above the icon on hover / keyboard focus */
-.ico-btn::after { content: attr(data-tip); position: absolute; bottom: calc(100% + 10px); left: -2px; transform: translateY(4px); background: var(--ink); color: var(--bg); font-size: 13px; font-weight: 500; padding: 6px 11px; border-radius: 8px; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .15s, transform .15s; z-index: 5; }
-.ico-btn::before { content: ""; position: absolute; bottom: calc(100% + 4px); left: 50%; transform: translate(-50%, 4px); border: 6px solid transparent; border-top-color: var(--ink); border-bottom: 0; opacity: 0; pointer-events: none; transition: opacity .15s, transform .15s; }
-.ico-btn:hover::after, .ico-btn:focus-visible::after { opacity: 1; transform: translateY(0); }
-.ico-btn:hover::before, .ico-btn:focus-visible::before { opacity: 1; transform: translate(-50%, 0); }
 .lead { font-size: 19px; color: var(--muted); max-width: 680px; margin: 0 0 24px; }
 .chips span { display: inline-block; font-size: 13.5px; padding: 5px 13px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); margin: 0 6px 8px 0; }
 .socials { margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap; }

@@ -6,31 +6,14 @@ title: Home
   <span class="eyebrow">● {{ site.affiliation_short }}</span>
   <h1>{{ site.hero_title }}</h1>
   <p class="tagline">{{ site.hero_subtitle }}</p>
-  <ul class="contact" aria-label="Contact">
-    {%- if site.links.email != "" %}{% assign em = site.links.email | split: "@" %}
-    <li><a class="ico-btn" href="#" data-u="{{ em[0] }}" data-d="{{ em[1] }}" data-name="Email" aria-label="Email"><span aria-hidden="true">✉️</span></a></li>
-    {%- endif %}
-    {%- if site.links.linkedin != "" %}
-    <li><a class="ico-btn" href="{{ site.links.linkedin }}" target="_blank" rel="noopener" data-name="LinkedIn" aria-label="LinkedIn"><span aria-hidden="true">💼</span></a></li>
-    {%- endif %}
-    {%- if site.links.avesis != "" %}
-    <li><a class="ico-btn" href="{{ site.links.avesis }}" target="_blank" rel="noopener" data-name="Gazi AVESİS" aria-label="Gazi AVESİS"><span aria-hidden="true">🎓</span></a></li>
-    {%- endif %}
-    {%- if site.links.github != "" %}
-    <li><a class="ico-btn" href="{{ site.links.github }}" target="_blank" rel="noopener" data-name="GitHub" aria-label="GitHub"><span aria-hidden="true">💻</span></a></li>
-    {%- endif %}
-    {%- if site.links.orcid != "" %}
-    <li><a class="ico-btn" href="{{ site.links.orcid }}" target="_blank" rel="noopener" data-name="ORCID" aria-label="ORCID"><span aria-hidden="true">🆔</span></a></li>
-    {%- endif %}
-    {%- if site.links.scholar != "" %}
-    <li><a class="ico-btn" href="{{ site.links.scholar }}" target="_blank" rel="noopener" data-name="Google Scholar" aria-label="Google Scholar"><span aria-hidden="true">📚</span></a></li>
-    {%- endif %}
-  </ul>
   <p class="lead">{{ site.bio }}</p>
   <div class="socials">
     {% if site.links.cv != "" %}<a class="btn primary" href="{{ site.links.cv | relative_url }}">CV (PDF)</a>{% endif %}
     <a class="btn{% if site.links.cv == "" %} primary{% endif %}" href="{{ '/posters/' | relative_url }}">Posters &amp; Talks</a>
-    <a class="btn" href="{{ '/projects/' | relative_url }}">Projects</a>
+    {% if site.links.orcid != "" %}<a class="btn" href="{{ site.links.orcid }}">ORCID</a>{% endif %}
+    {% if site.links.scholar != "" %}<a class="btn" href="{{ site.links.scholar }}">Google Scholar</a>{% endif %}
+    {% if site.links.github != "" %}<a class="btn" href="{{ site.links.github }}">GitHub</a>{% endif %}
+    {% if site.links.email != "" %}<a class="btn" href="mailto:{{ site.links.email }}">Email</a>{% endif %}
   </div>
 </section>
 

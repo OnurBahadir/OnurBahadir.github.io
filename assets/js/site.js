@@ -196,21 +196,6 @@
     if (h && byId[h]) openPoster(h, false);
   }
 
-  /* ---------- contact icons: tooltips + email assembled here, not in the HTML ---------- */
-  document.querySelectorAll(".ico-btn").forEach(function (a) {
-    var name = a.getAttribute("data-name") || "";
-    var shown;
-    if (a.hasAttribute("data-u")) {
-      shown = a.getAttribute("data-u") + "@" + a.getAttribute("data-d");
-      a.href = "mailto:" + shown;
-    } else {
-      shown = a.href.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
-    }
-    a.setAttribute("data-tip", name + " · " + shown);
-    a.setAttribute("aria-label", name + ": " + shown);
-    a.title = "";
-  });
-
   /* ---------- theme toggle ---------- */
   var tt = document.getElementById("theme-toggle");
   if (tt) {
