@@ -7,6 +7,13 @@
   url: https://github.com/OnurBahadir/mergen3d
   featured: true
 
+- name: MLIP2D
+  description: "Python workflow for 2D monolayers with machine-learning interatomic potentials (MACE) and GPAW: relaxation, phonons, molecular dynamics and electronic structure, with publication-style figures."
+  languages: Python
+  year: "2026"
+  url: https://github.com/OnurBahadir/Mlip2D_core
+  featured: true
+
 - name: SLM wavefront shaping
   description: Experimental focusing of broadband light with a spatial light modulator and CCD feedback.
   languages: Python
@@ -19,7 +26,6 @@
   languages: Python · Rust
   year: "2020–2023"
   url: https://github.com/OnurBahadir/physics-projects
-  featured: true
 
 - name: Project Euler
   description: Solutions to Project Euler problems.
